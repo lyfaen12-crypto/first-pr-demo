@@ -1,6 +1,6 @@
 # First PR Demo
 
-This is a smple demo repository to practice opening pull requets on GitHub.
+This is a simple demo repository to practice opening pull requests on GitHub.
 
 ## How to contribute
 
